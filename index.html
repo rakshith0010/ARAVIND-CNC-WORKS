@@ -69,6 +69,9 @@
 
       <div class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
         <a href="#services" class="hover:text-amber-400 transition">Services</a>
+        <a href="#videos" class="hover:text-amber-400 transition flex items-center gap-1 text-amber-400">
+          <i data-lucide="play-circle" class="w-4 h-4"></i> Live Videos
+        </a>
         <a href="#gallery" class="hover:text-amber-400 transition">Job Showcase</a>
         <a href="#machinery" class="hover:text-amber-400 transition">Machinery Fleet</a>
         <a href="#quality" class="hover:text-amber-400 transition">Tolerance & QC</a>
@@ -104,7 +107,7 @@
         </h1>
 
         <p class="text-slate-400 text-base sm:text-lg max-w-xl">
-          Coimbatore's specialized machining facility for Die Casting Components, long shaft lathe turning, complex bronze threading, and custom tooling dies built to micron tolerances.
+          Coimbatore's specialized machining facility for Die Casting Components, heavy lathe turning, precision motorcycle crash guards, bronze lead screws, and custom tooling dies built to micron tolerances.
         </p>
 
         <!-- Bullet Highlights -->
@@ -128,9 +131,9 @@
             <i data-lucide="calculator" class="w-4 h-4"></i>
             Calculate Instant Estimate
           </a>
-          <a href="#gallery" class="px-6 py-3.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-medium text-sm transition border border-slate-700 flex items-center gap-2">
-            <i data-lucide="eye" class="w-4 h-4 text-slate-400"></i>
-            View Finished Work
+          <a href="#videos" class="px-6 py-3.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-medium text-sm transition border border-slate-700 flex items-center gap-2">
+            <i data-lucide="play" class="w-4 h-4 text-amber-400"></i>
+            Watch Workshop Action
           </a>
         </div>
       </div>
@@ -153,7 +156,98 @@
     </div>
   </section>
 
-  <!-- CORE PRODUCTS & WORK SHOWCASE (WITH YOUR EXACT IMAGES) -->
+  <!-- LIVE PRODUCTION VIDEOS SECTION -->
+  <section id="videos" class="py-20 bg-[#080d16] border-b border-slate-800 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-amber-400 font-mono text-xs uppercase tracking-wider block mb-2">// SHOP-FLOOR OPERATIONS</span>
+          <h2 class="text-3xl sm:text-4xl font-display font-bold text-white flex items-center gap-3">
+            Machining In Action
+            <span class="px-2.5 py-0.5 rounded-full bg-red-500/10 border border-red-500/30 text-red-400 text-xs font-mono font-normal flex items-center gap-1">
+              <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span> Live Videos
+            </span>
+          </h2>
+        </div>
+        <p class="text-slate-400 text-sm max-w-md">
+          Real recorded footage from our Eachanari shop floor demonstrating heavy-diameter lathe turning and precision CNC-turned automotive assemblies.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Video 1: Heavy Disc Turning -->
+        <div class="lg:col-span-7 bg-slate-900/90 rounded-2xl overflow-hidden border border-slate-800 shadow-2xl flex flex-col">
+          <div class="relative bg-black aspect-video flex items-center justify-center overflow-hidden">
+            <video 
+              id="video1"
+              class="w-full h-full object-cover" 
+              controls 
+              playsinline
+              preload="metadata"
+              poster="ANWiy9REgQ8-gsdQhpj_OS5Sagw7wu7x.jpg">
+              <source src="video_1.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <span class="absolute top-3 left-3 bg-black/80 backdrop-blur-md text-amber-400 font-mono text-[11px] px-2.5 py-1 rounded border border-amber-500/30 pointer-events-none">
+              Heavy Facing & Boring
+            </span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between gap-4 mb-2">
+              <h3 class="font-display font-bold text-xl text-white">Large-Diameter Faceplate Turning</h3>
+              <span class="text-xs font-mono text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded border border-amber-400/20">Heavy Lathe Bay</span>
+            </div>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Facing and balancing a large-diameter circular casting flange on our heavy-duty geared lathe. High rotational precision guarantees zero axial runout for automotive and pump assembly hubs.
+            </p>
+            <div class="grid grid-cols-3 gap-2 mt-4 pt-4 border-t border-slate-800 text-xs font-mono text-slate-300">
+              <div>Swing: <strong class="text-white block">Large Flange</strong></div>
+              <div>Operation: <strong class="text-white block">Face & Rim</strong></div>
+              <div>Feed: <strong class="text-white block">Rigid Geared</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 2: CNC Turned Frame Slider Assembly -->
+        <div class="lg:col-span-5 bg-slate-900/90 rounded-2xl overflow-hidden border border-slate-800 shadow-2xl flex flex-col">
+          <div class="relative bg-black aspect-[9/10] sm:aspect-video lg:aspect-[9/10] flex items-center justify-center overflow-hidden">
+            <video 
+              id="video2"
+              class="w-full h-full object-cover" 
+              controls 
+              playsinline
+              preload="metadata"
+              poster="ANWiy9SwxxRmNwOxlHGPK3fOox6cAECl.jpg">
+              <source src="video_2.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <span class="absolute top-3 left-3 bg-black/80 backdrop-blur-md text-emerald-400 font-mono text-[11px] px-2.5 py-1 rounded border border-emerald-500/30 pointer-events-none">
+              Automotive Turning
+            </span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between gap-4 mb-2">
+              <h3 class="font-display font-bold text-xl text-white">Turned Crash Sliders & Billet Hardware</h3>
+              <span class="text-xs font-mono text-emerald-400 bg-emerald-400/10 px-2 py-0.5 rounded border border-emerald-400/20">Assembly Inspection</span>
+            </div>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Precision CNC turned Yamaha-branded delrin and aluminum alloy crash guards with anodized spacers, high-tensile hardware, and direct motorcycle chassis fitment verification.
+            </p>
+            <div class="grid grid-cols-2 gap-2 mt-4 pt-4 border-t border-slate-800 text-xs font-mono text-slate-300">
+              <div>Materials: <strong class="text-white block">Delrin + Billet Al</strong></div>
+              <div>Finish: <strong class="text-white block">Anodized Black/Teal</strong></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CORE PRODUCTS & WORK SHOWCASE -->
   <section id="gallery" class="py-20 bg-[#0d131f] border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-8">
       
@@ -253,7 +347,7 @@
     </div>
   </section>
 
-  <!-- MACHINERY FLEET & WORKSHOP (FEATURING YOUR WORKSHOP & LATHE PHOTOS) -->
+  <!-- MACHINERY FLEET & WORKSHOP -->
   <section id="machinery" class="py-20 bg-[#0b0f17] border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-8">
       
@@ -335,7 +429,7 @@
     </div>
   </section>
 
-  <!-- QUALITY ASSURANCE & BORE MEASUREMENT (WITH INSIZE GAUGE PHOTO) -->
+  <!-- QUALITY ASSURANCE & BORE MEASUREMENT -->
   <section id="quality" class="py-20 bg-[#0d131f] border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -415,6 +509,7 @@
               <option value="Long Shaft Lathe Turning">Long Shaft Lathe Turning</option>
               <option value="Bronze Lead Screw / Threading">Bronze Lead Screw / Threading</option>
               <option value="Precision Die Tooling / Core Pin">Precision Die Tooling / Core Pin</option>
+              <option value="Motorcycle Slider / Crash Guard Turning">Motorcycle Slider / Crash Guard Turning</option>
               <option value="General Batch CNC Turning">General Batch CNC Turning</option>
             </select>
           </div>
@@ -427,6 +522,7 @@
               <option value="Phosphor Bronze / Gunmetal">Phosphor Bronze / Gunmetal</option>
               <option value="Stainless Steel (SS 304/316)">Stainless Steel (SS 304/316)</option>
               <option value="Aluminum / Die Cast Alloy">Aluminum / Die Cast Alloy</option>
+              <option value="Delrin / Engineering Plastic">Delrin / Engineering Plastic</option>
               <option value="Cast Iron (CI)">Cast Iron (CI)</option>
             </select>
           </div>
@@ -488,7 +584,7 @@
               </div>
               <div class="text-sm">
                 <strong class="text-white block font-medium">Factory Address</strong>
-                <span class="text-slate-400">18/1B, Sathya Gounder Thottam, Near Mathena Masjid Mosque, SIDCO Eachanari, Coimbatore - 641021, Tamil Nadu.</span>
+                <span class="text-slate-400">18/1B, Sathya Gounder Thottam, Near Mathena Masjid Mosque, SIDCO Eachanari, Coimbatore - 641021, Tamil Nadu[cite: 1].</span>
               </div>
             </div>
 
@@ -499,7 +595,7 @@
               <div class="text-sm">
                 <strong class="text-white block font-medium">Direct Phone Numbers</strong>
                 <a href="tel:9944889094" class="text-amber-400 hover:underline">+91 99448 89094</a> / 
-                <a href="tel:8300520190" class="text-amber-400 hover:underline">+91 83005 20190</a>
+                <a href="tel:8300520190" class="text-amber-400 hover:underline">+91 83005 20190</a>[cite: 1]
               </div>
             </div>
 
@@ -519,7 +615,7 @@
               </div>
               <div class="text-sm">
                 <strong class="text-white block font-medium">Commercial Credentials</strong>
-                <span class="text-slate-400 font-mono">GSTIN: 33BCZPA3973J1Z5</span>
+                <span class="text-slate-400 font-mono">GSTIN: 33BCZPA3973J1Z5</span>[cite: 1]
               </div>
             </div>
 
@@ -567,6 +663,8 @@
       <div class="flex items-center gap-4 font-mono">
         <span>GST: 33BCZPA3973J1Z5</span>
         <span>•</span>
+        <a href="#videos" class="hover:text-amber-400 transition">Videos</a>
+        <span>•</span>
         <a href="#gallery" class="hover:text-amber-400 transition">Job Showcase</a>
         <span>•</span>
         <a href="#contact" class="hover:text-amber-400 transition">Contact</a>
@@ -576,10 +674,10 @@
 
   <!-- FLOATING QUICK CONNECT BUTTONS -->
   <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
-    <a href="https://wa.me/919944889094?text=Hello%20Aravind%20CNC%20Works,%20I%20have%20an%20urgent%20machining%20job%20requirement." target="_blank" class="w-13 h-13 p-3.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white shadow-2xl shadow-emerald-500/40 flex items-center justify-center transition-transform hover:scale-110" title="Chat on WhatsApp">
+    <a href="https://wa.me/919944889094?text=Hello%20Aravind%20CNC%20Works,%20I%20have%20an%20urgent%20machining%20job%20requirement." target="_blank" class="w-12 h-12 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white shadow-2xl shadow-emerald-500/40 flex items-center justify-center transition-transform hover:scale-110" title="Chat on WhatsApp">
       <i data-lucide="message-circle" class="w-6 h-6"></i>
     </a>
-    <a href="tel:9944889094" class="w-13 h-13 p-3.5 rounded-full bg-amber-500 hover:bg-amber-400 text-black shadow-2xl shadow-amber-500/40 flex items-center justify-center transition-transform hover:scale-110" title="Call Now">
+    <a href="tel:9944889094" class="w-12 h-12 rounded-full bg-amber-500 hover:bg-amber-400 text-black shadow-2xl shadow-amber-500/40 flex items-center justify-center transition-transform hover:scale-110" title="Call Now">
       <i data-lucide="phone" class="w-6 h-6"></i>
     </a>
   </div>
